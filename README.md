@@ -11,15 +11,24 @@ hᧉw𖹭𖹭 ! , My n⍺ຼׄmᧉ i꯴ Thᧉodorᧉ, buƚ y𖹭u c⍺ຼׄⴂ�
             a🅑𖹭ut mᧉ !
 
 Pr𖹭n𖹭uns :: Hᧉ/him
+
 F/𖹭 ' ა :: Wpⴂᩫz , Piᧉrr𖹭t , B𖹭xtᧉⴂᩫ  &  Wiℓℓ ! 
+
 Kiⴂᩫ ' ა :: Mr Puzzℓᧉა , Jax , Y𖹭აhiki, V𖹭x & Astr𖹭 !  💤 
-Dblა ᩡ .  Dⴂᩫiuf , plა .
+
+dblა ᩡ .  Dⴂᩫiuf , plა .
+
 🇧🇷
+
 C⍺ຼׄv & ꯴mg4 #1 f⍺ຼׄⴂᩫ 🥹💝
+
 Iⴂᩫfp - t 
+
 ⍺ຼׄmbivᧉrt .
 
-    ㅤׄㅤ⋰  ִㅤֺ    ִ  ⁝  ִㅤֺ    ִ  ⋱ㅤׄㅤㅤׅׅ
+ 
+   ㅤׄㅤ⋰  ִㅤֺ    ִ  ⁝  ִㅤֺ    ִ  ⋱ㅤׄㅤㅤׅׅ
+
 Plᧉ⍺ຼׄ꯴ᧉ intᧉr⍺ຼׄct with mᧉ !!!
 
 
