@@ -6,7 +6,7 @@ hᧉw𖹭𖹭 ! , My n⍺ຼׄmᧉ i꯴ Thᧉodorᧉ, buƚ y𖹭u c⍺ຼׄⴂ�
    
 ࿙᷒ᰰ࡛࿚ᵕ࿙࡛࿚ᰰ᷒                       ࿙᷒ᰰ࡛࿚ᵕ࿙࡛࿚ᰰ᷒  
 
-            ⍺ຼׄ🅑𖹭ut mᧉ !
+            a🅑𖹭ut mᧉ !
 
 Pr𖹭n𖹭uns :: Hᧉ/him
 F/𖹭 ' ა :: Wpⴂᩫz , Piᧉrr𖹭t , B𖹭xtᧉⴂᩫ  &  Wiℓℓ ! 
